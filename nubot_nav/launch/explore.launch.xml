@@ -1,0 +1,12 @@
+<launch>
+  <arg name="world" default="nubot_simple.sdf"
+       description="World to explore: nubot_simple.sdf or nubot_world.sdf" />
+
+  <include file="$(find-pkg-share nubot_nav)/launch/manual_explore.launch.xml">
+    <arg name="world" value="$(var world)" />
+  </include>
+
+  <node pkg="nubot_nav" exec="explore">
+    <param name="use_sim_time" value="true" />
+  </node>
+</launch>

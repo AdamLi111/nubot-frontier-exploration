@@ -19,5 +19,6 @@ import pytest
 @pytest.mark.linter
 @pytest.mark.pep257
 def test_pep257() -> None:
-    rc = main(argv=['.', 'test'])
+    # D406/D407 are numpy-only section rules; ignoring them lets Google docstrings pass.
+    rc = main(argv=['.', 'test', '--add-ignore', 'D406,D407'])
     assert rc == 0, 'Found code style errors / warnings'

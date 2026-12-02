@@ -247,7 +247,7 @@ local_costmap:
       width: 6
       height: 6
       resolution: 0.05
-      robot_radius: 1.5
+      robot_radius: 1.3
       plugins: ["voxel_layer", "inflation_layer"]
       filters: ["keepout_filter"]
       keepout_filter:
@@ -259,7 +259,7 @@ local_costmap:
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
         cost_scaling_factor: 3.0
-        inflation_radius: 1.8
+        inflation_radius: 1.6
       voxel_layer:
         plugin: "nav2_costmap_2d::VoxelLayer"
         enabled: true
@@ -299,7 +299,7 @@ global_costmap:
       publish_frequency: 1.0
       global_frame: map
       robot_base_frame: base_link
-      robot_radius: 1.5
+      robot_radius: 1.3
       resolution: 0.05
       track_unknown_space: true
       plugins: ["static_layer", "obstacle_layer", "inflation_layer"]
@@ -341,7 +341,7 @@ global_costmap:
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
         cost_scaling_factor: 3.0
-        inflation_radius: 1.8
+        inflation_radius: 1.6
       always_send_full_costmap: true
       introspection_mode: "disabled"
 
