@@ -12,6 +12,7 @@ setup(
     ('share/' + package_name, ['package.xml']),
     ('share/' + package_name + '/launch', ['launch/manual_explore.launch.xml']),
     ('share/' + package_name + '/config', ['config/nubot_nav.rviz']),
+    ('share/' + package_name + '/config', ['config/nubot_nav.rviz', 'config/nav2_params.yaml']),
     ],
     package_data={'': ['py.typed']},
     install_requires=['setuptools'],

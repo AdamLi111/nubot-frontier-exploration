@@ -10,6 +10,7 @@
   <include file='$(find-pkg-share nav2_bringup)/launch/bringup_launch.py'>
     <arg name="slam" value="true" />
     <arg name="use_sim_time" value="True" />
+    <arg name="params_file" value="$(find-pkg-share nubot_nav)/config/nav2_params.yaml" />
   </include>
 
   <node pkg="rviz2" exec="rviz2" name="rviz2"
