@@ -6,7 +6,7 @@
         - nubot_nav/nubot_nav/explore.py (reviewed and edited by me)
         - nubot_nav/test/test_frontier.py
     - Files written by me:
-        - README.md
+        - README.md (edited by AI)
         - nubot_nav/nubot_nav/frontier.py (debugged with the help of AI)
         - nubot_nav/launch/explore.launch.xml
         - nubot_nav/launch/manual_explore.launch.xml
