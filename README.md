@@ -49,8 +49,10 @@ Frontiers are shown in rviz as green points on the `frontiers` topic.
 
 ## Videos
 
+Previews at 8× speed; click one for the full recording (WebM).
+
 ### Manual Exploration
-https://github.com/user-attachments/assets/3c73c7f1-8a2e-4c2c-98e7-54e177bf9821
+[![Manual exploration in rviz, 8x speed](media/manual_exploration.webp)](media/manual_exploration.webm)
 
 ### Frontier Exploration
-https://github.com/user-attachments/assets/95a76855-d02f-453e-b7ce-ea2d705cfbe3
+[![Frontier exploration in rviz, 8x speed](media/frontier_exploration.webp)](media/frontier_exploration.webm)
